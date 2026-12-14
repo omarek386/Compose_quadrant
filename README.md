@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=220&section=header&text=Compose%20Quadrant&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Jetpack%20Compose%202%C3%972%20Layout%20Showcase%20for%20Android&descAlignY=60&descSize=16&descColor=E6F2F2" alt="Compose Quadrant Header Banner" width="100%" />
+  <img src="assets/banner.svg" alt="Compose Quadrant Header Banner" width="100%" />
 </div>
 
 <div align="center">
@@ -158,5 +158,5 @@ chmod +x gradlew
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=110&section=footer" alt="Compose Quadrant Footer Banner" width="100%" />
+  <img src="assets/footer.svg" alt="Compose Quadrant Footer Banner" width="100%" />
 </div>
